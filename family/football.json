@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:44:16.078Z",
+  "updated_at": "2026-11-29T01:51:08.123Z",
   "provider": "ESPN public schedule and game summary; best-effort availability",
   "games": [
     {
@@ -269,15 +269,15 @@
       "venue": "Bryant-Denny Stadium",
       "city": "Tuscaloosa",
       "state": "AL",
-      "status": "pre",
+      "status": "in",
       "snapshot_date": "2026-11-28",
-      "odds_as_of": "2026-11-28T20:44:16.078Z",
-      "odds_provider": "DraftKings",
-      "odds_spread": "ALA -14",
-      "odds_total": 51.5,
+      "odds_as_of": "2026-11-29T01:51:08.123Z",
+      "odds_provider": "Draft Kings",
+      "odds_spread": "ALA -12.5",
+      "odds_total": 52.5,
       "odds_moneyline": {
-        "home": -675,
-        "away": 490
+        "home": -500,
+        "away": 380
       },
       "announced_window": null
     }
