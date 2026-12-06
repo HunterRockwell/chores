@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:03:39.934Z",
+  "updated_at": "2026-12-06T01:27:46.404Z",
   "provider": "ESPN public schedule and game summary; best-effort availability",
   "games": [
     {
@@ -271,14 +271,11 @@
       "state": "AL",
       "status": "post",
       "snapshot_date": "2026-12-05",
-      "odds_as_of": "2026-12-05T19:03:39.934Z",
-      "odds_provider": "DraftKings",
-      "odds_spread": "ALA -12.5",
-      "odds_total": 52.5,
-      "odds_moneyline": {
-        "home": -500,
-        "away": 380
-      },
+      "odds_as_of": null,
+      "odds_provider": null,
+      "odds_spread": null,
+      "odds_total": null,
+      "odds_moneyline": null,
       "announced_window": null
     }
   ],
