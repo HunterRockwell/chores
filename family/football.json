@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:30:45.947Z",
+  "updated_at": "2026-12-07T00:56:30.710Z",
   "provider": "ESPN public schedule and game summary; best-effort availability",
   "games": [
     {
@@ -277,6 +277,29 @@
       "odds_total": null,
       "odds_moneyline": null,
       "announced_window": null
+    },
+    {
+      "id": "401874406",
+      "season": 2026,
+      "date": "2026-12-18",
+      "home_team_id": "333",
+      "away_team_id": "2132",
+      "opponent_name": "Cincinnati",
+      "alabama_home": true,
+      "neutral_site": true,
+      "kickoff_utc": "2026-12-18T19:30:00.000Z",
+      "kickoff_status": "confirmed",
+      "venue": "Raymond James Stadium",
+      "city": "Tampa",
+      "state": "FL",
+      "status": "pre",
+      "snapshot_date": "2026-12-06",
+      "odds_as_of": null,
+      "odds_provider": null,
+      "odds_spread": null,
+      "odds_total": null,
+      "odds_moneyline": null,
+      "announced_window": null
     }
   ],
   "teams": [
@@ -370,6 +393,13 @@
       "athletic_display_name": "Auburn Tigers",
       "abbreviation": "AUB",
       "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+    },
+    {
+      "id": "2132",
+      "name": "Cincinnati",
+      "athletic_display_name": "Cincinnati Bearcats",
+      "abbreviation": "CIN",
+      "logo_url": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png"
     }
   ]
 }
