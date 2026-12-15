@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:20:07.368Z",
+  "updated_at": "2026-12-15T07:18:37.775Z",
   "provider": "ESPN public schedule and game summary; best-effort availability",
   "games": [
     {
@@ -294,8 +294,8 @@
       "state": "FL",
       "status": "pre",
       "snapshot_date": "2026-12-14",
-      "odds_as_of": "2026-12-14T09:20:07.368Z",
-      "odds_provider": "DraftKings",
+      "odds_as_of": "2026-12-15T07:18:37.775Z",
+      "odds_provider": "Draft Kings",
       "odds_spread": "ALA -14",
       "odds_total": 54.5,
       "odds_moneyline": {
