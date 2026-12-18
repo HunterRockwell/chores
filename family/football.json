@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:38:01.577Z",
+  "updated_at": "2026-12-18T22:37:38.471Z",
   "provider": "ESPN public schedule and game summary; best-effort availability",
   "games": [
     {
@@ -292,12 +292,12 @@
       "venue": "Raymond James Stadium",
       "city": "Tampa",
       "state": "FL",
-      "status": "pre",
+      "status": "in",
       "snapshot_date": "2026-12-18",
-      "odds_as_of": "2026-12-18T18:38:01.577Z",
+      "odds_as_of": "2026-12-18T22:37:38.471Z",
       "odds_provider": "DraftKings",
       "odds_spread": "ALA -14",
-      "odds_total": 55.5,
+      "odds_total": 56.5,
       "odds_moneyline": {
         "home": -575,
         "away": 425
